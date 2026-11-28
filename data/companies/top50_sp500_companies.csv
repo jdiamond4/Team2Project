@@ -1,0 +1,51 @@
+rank,company,symbols,CIK,snapshot_date,ranking_source,cik_source
+1,Apple Inc.,AAPL,0000320193,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+2,MICROSOFT CORP,MSFT,0000789019,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+3,NVIDIA CORP,NVDA,0001045810,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+4,Alphabet Inc.,"GOOGL,GOOG",0001652044,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+5,AMAZON COM INC,AMZN,0001018724,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+6,"Meta Platforms, Inc.",META,0001326801,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+7,"Tesla, Inc.",TSLA,0001318605,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+8,Broadcom Inc.,AVGO,0001730168,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+9,ELI LILLY & Co,LLY,0000059478,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+10,BERKSHIRE HATHAWAY INC,BRK.B,0001067983,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+11,Walmart Inc.,WMT,0000104169,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+12,JPMORGAN CHASE & CO,JPM,0000019617,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+13,VISA INC.,V,0001403161,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+14,MICRON TECHNOLOGY INC,MU,0000723125,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+15,ADVANCED MICRO DEVICES INC,AMD,0000002488,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+16,JOHNSON & JOHNSON,JNJ,0000200406,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+17,ExxonMobil Holdings Corp,XOM,0002115436,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+18,Mastercard Inc,MA,0001141391,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+19,AbbVie Inc.,ABBV,0001551152,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+20,COSTCO WHOLESALE CORP /NEW,COST,0000909832,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+21,COCA COLA CO,KO,0000021344,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+22,Palantir Technologies Inc.,PLTR,0001321655,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+23,CHEVRON CORP,CVX,0000093410,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+24,PROCTER & GAMBLE Co,PG,0000080424,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+25,"CISCO SYSTEMS, INC.",CSCO,0000858877,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+26,"HOME DEPOT, INC.",HD,0000354950,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+27,"Merck & Co., Inc.",MRK,0000310158,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+28,BANK OF AMERICA CORP /DE/,BAC,0000070858,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+29,GENERAL ELECTRIC CO,GE,0000040545,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+30,ORACLE CORP,ORCL,0001341439,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+31,UNITEDHEALTH GROUP INC,UNH,0000731766,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+32,INTEL CORP,INTC,0000050863,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+33,Palo Alto Networks Inc,PANW,0001327567,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+34,Philip Morris International Inc.,PM,0001413329,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+35,RTX Corp,RTX,0000101829,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+36,MORGAN STANLEY,MS,0000895421,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+37,TEXAS INSTRUMENTS INC,TXN,0000097476,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+38,CATERPILLAR INC,CAT,0000018230,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+39,AMGEN INC,AMGN,0000318154,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+40,APPLIED MATERIALS INC /DE,AMAT,0000006951,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+41,THERMO FISHER SCIENTIFIC INC.,TMO,0000097745,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+42,NETFLIX INC,NFLX,0001065280,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+43,WELLS FARGO & COMPANY/MN,WFC,0000072971,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+44,LINDE PLC,LIN,0001707925,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+45,LAM RESEARCH CORP,LRCX,0000707549,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+46,INTERNATIONAL BUSINESS MACHINES CORP,IBM,0000051143,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+47,GOLDMAN SACHS GROUP INC,GS,0000886982,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+48,"CrowdStrike Holdings, Inc.",CRWD,0001535527,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+49,"Arista Networks, Inc.",ANET,0001596532,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
+50,"GILEAD SCIENCES, INC.",GILD,0000882095,2026-11-27,https://www.slickcharts.com/sp500,https://www.sec.gov/files/company_tickers.json
