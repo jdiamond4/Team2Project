@@ -4,9 +4,9 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Project title:** Insider Purchase Market Outperformance
+- **Team members:** Meena Sakthi, Abdul-Salam Gidado,BAI Yongqi, Justin Diamond 
+- **Repository URL:** https://github.com/jdiamond4/Team2Project
 
 ## Repository structure
 
@@ -20,11 +20,11 @@ Fork this repository once for your team and use the fork as the single record of
 ```
 
 - `notebook.ipynb` is the primary notebook. It runs from beginning to end
-  and reproduce the results reported in `final_report.docx`.
+and reproduce the results reported in `final_report.docx`.
 - `final_report.docx` is the required report template. Complete it without
-  changing the filename.
+changing the filename.
 - `data/` contains the data needed to reproduce the analysis or instructions
-  for obtaining data that cannot be included in the repository.
+for obtaining data that cannot be included in the repository.
 
 ## Getting started
 
@@ -32,13 +32,15 @@ Fork this repository once for your team and use the fork as the single record of
 2. Replace the project-information placeholders above and in `notebook.ipynb`.
 3. Add your data or complete access instructions in `data/README.md`.
 4. Develop the complete analysis in `notebook.ipynb` using regular,
+
    descriptive Git commits.
 5. Complete `final_report.docx` from the included template and keep it in the
+
    repository.
 
 ## Before submission
 
 - Restart the notebook kernel and run every cell from beginning to end.
 - Confirm that the report links to the repository, `notebook.ipynb`, and the
-  data or stable data-access instructions.
+data or stable data-access instructions.
 - Confirm that all required project files are committed and pushed.
