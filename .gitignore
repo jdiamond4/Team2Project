@@ -1,4 +1,7 @@
 .ipynb_checkpoints/
 .DS_Store
+.venv/
 /data/*_form345/
 /data/*.zip
+/data/prices/
+/data/processed/
