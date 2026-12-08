@@ -1,11 +1,9 @@
 # DS 3001 Semester Project
 
-Fork this repository once for your team and use the fork as the single record of your semester project.
-
 ## Project information
 
 - **Project title:** Insider Purchase Market Outperformance
-- **Team members:** Meena Sakthi, Abdul-Salam Gidado,BAI Yongqi, Justin Diamond 
+- **Team members:** Meena Sakthi, Abdul-Salam Gidado, BAI Yongqi, Justin Diamond
 - **Repository URL:** https://github.com/jdiamond4/Team2Project
 
 ## Repository structure
@@ -16,31 +14,38 @@ Fork this repository once for your team and use the fork as the single record of
 ├── notebook.ipynb
 ├── final_report.docx
 └── data/
-    └── README.md
+    ├── README.md
+    └── companies/
+        └── sp500_companies.csv
 ```
 
-- `notebook.ipynb` is the primary notebook. It runs from beginning to end
-and reproduce the results reported in `final_report.docx`.
-- `final_report.docx` is the required report template. Complete it without
-changing the filename.
-- `data/` contains the data needed to reproduce the analysis or instructions
-for obtaining data that cannot be included in the repository.
+- `notebook.ipynb` contains the complete analysis and reproduces the results in
+`final_report.docx`.
+- `final_report.docx` contains the final written report.
+- `data/companies/sp500_companies.csv` contains the S&P 500 company snapshot.
+- SEC filings and Yahoo Finance prices are downloaded and cached automatically
+when the notebook runs.
 
-## Getting started
+## How to run the project
 
-1. Fork this repository and clone your team's fork.
-2. Replace the project-information placeholders above and in `notebook.ipynb`.
-3. Add your data or complete access instructions in `data/README.md`.
-4. Develop the complete analysis in `notebook.ipynb` using regular,
+You need Python 3, `curl`, an internet connection, and enough free disk spacefor the downloaded SEC and market-price data. Alternatively you can import the repository and click run all. 
 
-   descriptive Git commits.
-5. Complete `final_report.docx` from the included template and keep it in the
+1. Clone the repository and enter the project folder:
+   ```bash
+    git clone https://github.com/jdiamond4/Team2Project.git
+    cd Team2Project
+   ```
+2. Create a virtual environment and install the required packages:
+   ```bash
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install jupyter pandas numpy matplotlib seaborn yfinance scikit-learn
+   ```
+3. Start Jupyter:
+   ```bash
+    jupyter notebook notebook.ipynb
+   ```
+4. In Jupyter, select **Kernel > Restart Kernel and Run All Cells**.
 
-   repository.
-
-## Before submission
-
-- Restart the notebook kernel and run every cell from beginning to end.
-- Confirm that the report links to the repository, `notebook.ipynb`, and the
-data or stable data-access instructions.
-- Confirm that all required project files are committed and pushed.
+The first time you run the notebook it will have to download all 28 quarterly SEC insider-transaction datasets and  
+historical prices from Yahoo Finance, so it will take longer than any later runs. Downloaded files are saved under `data/` and are excluded from Git due to their size.
